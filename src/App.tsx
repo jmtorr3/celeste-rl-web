@@ -75,7 +75,7 @@ function App() {
           className="chart"
           src={demoGif}
           alt="dqn_r1 agent completing celeste room 0"
-          style={{ width: '40%', maxWidth: '400px' }}
+          style={{ width: '40%', maxWidth: '480px', imageRendering: 'pixelated' }}
         />
         <span className="muted">
           dqn_r1 (plain dqn + semantic state) clearing room 0 at ε=0.05.

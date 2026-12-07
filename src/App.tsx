@@ -10,7 +10,8 @@ const heightDistribution = `${REPO_RAW}/docs/comparison/height_distribution.png`
 const dqnR1Curve = `${REPO_RAW}/docs/dqn_r1_curve.png`
 const v3R9Curve = `${REPO_RAW}/docs/v3_r9.png`
 const comparisonGif = `${REPO_RAW}/docs/comparison.gif`
-const demoGif = `${REPO_RAW}/docs/demo.gif`
+// ?v= changes whenever the GIF does, so browsers fetch the new one instead of a cached copy
+const demoGif = `${REPO_RAW}/docs/demo.gif?v=21756eb`
 
 function App() {
   const base = import.meta.env.BASE_URL
